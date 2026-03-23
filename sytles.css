@@ -1,0 +1,284 @@
+        * {
+          margin: 0;
+          padding: 0;
+          box-sizing: border-box;
+        }
+
+        body {
+          font-family: 'Inter', sans-serif;
+          line-height: 1.6;
+          color: #1e1e2a;
+          background-color: #fef9f0;
+        }
+
+        h1,
+        h2,
+        h3 {
+          font-family: 'Playfair Display', serif;
+          font-weight: 600;
+          color: #2c3e2f;
+          margin-bottom: 1rem;
+        }
+
+        h1 {
+          font-size: 2.5rem;
+          text-align: center;
+          margin-bottom: 1rem;
+        }
+
+        h2 {
+          font-size: 2rem;
+          border-left: 5px solid #f7d44a;
+          padding-left: 1rem;
+          margin: 2rem 0 1.5rem;
+        }
+
+        .container {
+          max-width: 1200px;
+          margin: 0 auto;
+          padding: 0 1.5rem;
+        }
+
+        /* HEADER Y NAVEGACIÓN */
+        header {
+          background-color: #2c3e2f;
+          position: sticky;
+          top: 0;
+          z-index: 100;
+        }
+
+        .navbar {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          flex-wrap: wrap;
+          padding: 1rem 1.5rem;
+          max-width: 1200px;
+          margin: 0 auto;
+        }
+
+        .logo {
+          font-family: 'Playfair Display', serif;
+          font-size: 1.5rem;
+          font-weight: 600;
+          color: #f7d44a;
+          text-decoration: none;
+        }
+
+        .nav-menu {
+          display: flex;
+          list-style: none;
+          gap: 2rem;
+        }
+
+        .nav-menu a {
+          color: white;
+          text-decoration: none;
+          font-weight: 500;
+          transition: color 0.2s;
+        }
+
+        .nav-menu a:hover {
+          color: #f7d44a;
+        }
+
+        /* HERO  */
+        .hero {
+          text-align: center;
+          padding: 3rem 0;
+          background: linear-gradient(135deg, #fef9f0 0%, #fff4e6 100%);
+          margin-bottom: 2rem;
+        }
+
+        .hero p {
+          max-width: 700px;
+          margin: 0 auto;
+          font-size: 1.2rem;
+          color: #2c3e2f;
+        }
+
+        .hero-img {
+          max-width: 100%;
+          border-radius: 12px;
+          margin-top: 2rem;
+          box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Cards */
+        .cards-grid {
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+          gap: 2rem;
+          margin: 2rem 0;
+        }
+
+        .card {
+          background: white;
+          border-radius: 16px;
+          overflow: hidden;
+          box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+          transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .card:hover {
+          transform: translateY(-5px);
+          box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+        }
+
+        .card img {
+          width: 100%;
+          height: 200px;
+          object-fit: cover;
+        }
+
+        .card-content {
+          padding: 1.5rem;
+        }
+
+        .card h3 {
+          font-size: 1.4rem;
+          margin-bottom: 0.5rem;
+        }
+
+        .card p {
+          color: #555;
+          margin-bottom: 1rem;
+        }
+
+        .card .curiosity {
+          font-size: 0.9rem;
+          background-color: #fef1cf;
+          padding: 0.5rem;
+          border-radius: 8px;
+          color: #8a6e2b;
+        }
+
+        /* Tenicas */
+        .tecnicas-grid {
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+          gap: 2rem;
+          margin: 2rem 0;
+        }
+
+        .tecnica-card {
+          text-align: center;
+          background: white;
+          padding: 1.5rem;
+          border-radius: 16px;
+          box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        }
+
+        .tecnica-icon {
+          font-size: 3rem;
+          margin-bottom: 1rem;
+        }
+
+        .tecnica-card h3 {
+          font-size: 1.3rem;
+        }
+
+        /* Maestros */
+        .maestros-grid {
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+          gap: 1.5rem;
+          margin: 2rem 0;
+        }
+
+        .maestro {
+          background: white;
+          border-radius: 12px;
+          padding: 1rem;
+          text-align: center;
+          box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+          transition: transform 0.2s;
+        }
+
+        .maestro:hover {
+          transform: scale(1.02);
+        }
+
+        .maestro img {
+          width: 100%;
+          border-radius: 50%;
+          aspect-ratio: 1 / 1;
+          object-fit: cover;
+          margin-bottom: 0.5rem;
+          border: 3px solid #f7d44a;
+        }
+
+        .maestro h4 {
+          font-size: 1.2rem;
+          margin-bottom: 0.25rem;
+        }
+
+        .maestro p {
+          font-size: 0.9rem;
+          color: #666;
+        }
+
+        /* Tinmeline */
+        .timeline {
+          display: flex;
+          flex-direction: column;
+          gap: 2rem;
+          margin: 2rem 0;
+        }
+
+        .timeline-item {
+          display: flex;
+          flex-wrap: wrap;
+          gap: 1rem;
+          background: white;
+          border-radius: 16px;
+          padding: 1.5rem;
+          box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+        }
+
+        .timeline-year {
+          font-family: 'Playfair Display', serif;
+          font-size: 2rem;
+          font-weight: 700;
+          color: #f7d44a;
+          background-color: #2c3e2f;
+          padding: 0.5rem 1rem;
+          border-radius: 40px;
+          min-width: 120px;
+          text-align: center;
+        }
+
+        .timeline-content {
+          flex: 1;
+        }
+
+        /* Footer */
+        footer {
+          background-color: #2c3e2f;
+          color: #ddd;
+          text-align: center;
+          padding: 2rem;
+          margin-top: 3rem;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+          .navbar {
+            flex-direction: column;
+            gap: 1rem;
+          }
+
+          .nav-menu {
+            gap: 1rem;
+            flex-wrap: wrap;
+            justify-content: center;
+          }
+
+          h1 {
+            font-size: 2rem;
+          }
+
+          h2 {
+            font-size: 1.6rem;
+          }
+        }

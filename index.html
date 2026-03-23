@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Historia del Grabado | Proyecto Escolar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..700&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+    <link href="./sytles.css" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <div class="navbar">
+        <a href="#" class="logo">🖨️ Historia del Grabado</a>
+        <ul class="nav-menu">
+            <li><a href="#">Inicio</a></li>
+            <li><a href="#tecnicas">Técnicas</a></li>
+            <li><a href="#maestros">Grandes maestros</a></li>
+            <li><a href="#cronologia">Línea de tiempo</a></li>
+        </ul>
+    </div>
+</header>
+
+<main>
+    <!-- HERO -->
+    <div class="hero">
+        <div class="container">
+            <h1>Un viaje a través de las técnicas y los maestros</h1>
+            <p>El grabado es mucho más que una técnica de impresión: es un lenguaje visual que ha transformado la forma en que las imágenes circulan, se comunican y se convierten en arte. Desde las primeras xilografías medievales hasta las experimentaciones contemporáneas, explora su historia.</p>
+            <img src="https://via.placeholder.com/1000x400?text=Grabado+antiguo+%28imagen+ilustrativa%29" alt="Grabado antiguo" class="hero-img">
+        </div>
+    </div>
+
+    <div class="container">
+        <!--  TÉCNICAS -->
+        <h2 id="tecnicas">📜 Técnicas de grabado</h2>
+        <div class="tecnicas-grid">
+            <div class="tecnica-card">
+                <div class="tecnica-icon">🪵</div>
+                <h3>Xilografía</h3>
+                <p>Grabado en madera. Se talla la imagen sobre una plancha de madera, se entinta y se estampa. Fue la primera técnica de grabado en Europa (siglo XV).</p>
+            </div>
+            <div class="tecnica-card">
+                <div class="tecnica-icon">🗡️</div>
+                <h3>Calcografía</h3>
+                <p>Grabado en metal con buril, aguafuerte o punta seca. Permite gran detalle y fue usada por Durero, Rembrandt y Goya.</p>
+            </div>
+            <div class="tecnica-card">
+                <div class="tecnica-icon">🪨</div>
+                <h3>Litografía</h3>
+                <p>Impresión desde una piedra caliza. Inventada en 1796, permite dibujar con lápiz graso. Usada por Toulouse-Lautrec y muchos artistas modernos.</p>
+            </div>
+            <div class="tecnica-card">
+                <div class="tecnica-icon">🖼️</div>
+                <h3>Serigrafía</h3>
+                <p>Estampación con plantillas sobre una tela tensada. Popularizada en el siglo XX por Warhol y el arte pop.</p>
+            </div>
+        </div>
+
+        <!--  GRANDES MAESTROS -->
+        <h2 id="maestros">🎨 Grandes maestros del grabado</h2>
+        <div class="maestros-grid">
+            <div class="maestro">
+                <img src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcS7ha_kRKtxn2s9ebitEbTPpy85jl_RnkUljX4A4pHLVcVhdT1VSEomxFAOCGaUFjtBec7ABaRre66ztW476G_vuQbybcUfxBeQLkQpxd7iBV6LxPQUclk1zQY3wvCEOGzTktrPcmZd29M&s=19" alt="Alberto Durero">
+                <h4>Alberto Durero</h4>
+                <p>1471-1528 · Alemania</p>
+                <p>Renacimiento, maestro de la xilografía y el buril.</p>
+            </div>
+            <div class="maestro">
+                <img src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcRBTB2RKPGcYVDHxSoOrMrR-Vu1FdyGxseloEcQUB5Jr0daaDQXXQS059i_ODg6boIMTYzQgMMo_pvXFj7LKXC7ZBUFPay8q44AYGGTrw77qJXJhxrJmu5yb3foL6VpigHVmQzCrTCVfy8&s=19" alt="Rembrandt">
+                <h4>Rembrandt</h4>
+                <p>1606-1669 · Países Bajos</p>
+                <p>Barroco, revolucionó el aguafuerte.</p>
+            </div>
+            <div class="maestro">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStZ6dtGpquSilu5FBWrak3CVqtXuSB2Ys8p8YCee9rXFttRNOD-lIn7NwXv1ukQYNBBLAIabiwWrAgSwTciNAyA5HT9gjImi69E5RLwddvIQ&s=10" alt="Francisco de Goya">
+                <h4>Francisco de Goya</h4>
+                <p>1746-1828 · España</p>
+                <p>Aguafuerte y aguatinta, serie "Los caprichos".</p>
+            </div>
+            <div class="maestro">
+                <img src="data:image/webp;base64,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" alt="José Guadalupe Posada">
+                <h4>José Guadalupe Posada</h4>
+                <p>1852-1913 · México</p>
+                <p>Grabado popular, creador de "La Catrina".</p>
+            </div>
+            <div class="maestro">
+                <img src="data:image/jpeg;base64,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" alt="Käthe Kollwitz">
+                <h4>Käthe Kollwitz</h4>
+                <p>1867-1945 · Alemania</p>
+                <p>Expresionismo, grabado social.</p>
+            </div>
+        </div>
+
+        <!-- Timeline -->
+        <h2 id="cronologia">⏳ Línea de tiempo</h2>
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-year">Siglo XV</div>
+                <div class="timeline-content">
+                    <h3>Xilografía europea</h3>
+                    <p>Los primeros grabados en madera aparecen en Europa para imágenes religiosas y naipes. En 1450, Gutenberg incorpora la xilografía para ilustrar libros.</p>
+                    <div class="curiosity">📖 Dato curioso: El primer libro con ilustraciones xilográficas fue el "Biblia pauperum".</div>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-year">Siglo XVI</div>
+                <div class="timeline-content">
+                    <h3>Durero y el apogeo del grabado</h3>
+                    <p>Alberto Durero eleva el grabado a categoría de obra de arte. Introduce la firma en sus planchas y crea series como "La vida de la Virgen".</p>
+                    <div class="curiosity">🔍 Dato curioso: Durero fue el primer artista en firmar y fechar sus grabados sistemáticamente.</div>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-year">Siglo XVII</div>
+                <div class="timeline-content">
+                    <h3>Rembrandt y el aguafuerte</h3>
+                    <p>Rembrandt explora el aguafuerte con un manejo pictórico de luces y sombras. Sus autorretratos grabados son únicos.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-year">Siglo XVIII-XIX</div>
+                <div class="timeline-content">
+                    <h3>Goya y la litografía</h3>
+                    <p>Goya crea series como "Los desastres de la guerra". A finales del siglo XVIII se inventa la litografía, que permite al artista dibujar directamente sobre la piedra.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-year">Siglo XX</div>
+                <div class="timeline-content">
+                    <h3>Serigrafía y arte popular</h3>
+                    <p>La serigrafía se populariza y es usada por Andy Warhol. En México, el Taller de Gráfica Popular difunde el grabado como medio de crítica social.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer>
+    <p>Proyecto escolar - Historia del Grabado. Fuentes: Museo del Prado, Rijksmuseum, Met Museum.</p>
+    <p>Imágenes ilustrativas de placeholder. Puedes reemplazarlas con imágenes de dominio público.</p>
+</footer>
+
+<!-- script de scroll suave -->
+<script>
+    document.querySelectorAll('.nav-menu a').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            const hash = this.getAttribute('href');
+            if (hash === '#') return;
+            if (hash.startsWith('#')) {
+                e.preventDefault();
+                const target = document.querySelector(hash);
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            }
+        });
+    });
+</script>
+</body>
+</html>
