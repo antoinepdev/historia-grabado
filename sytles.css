@@ -261,6 +261,10 @@
           margin-top: 3rem;
         }
 
+        .integrantes {
+          padding: 2rem;
+        }
+
         /* RESPONSIVE */
         @media (max-width: 768px) {
           .navbar {
